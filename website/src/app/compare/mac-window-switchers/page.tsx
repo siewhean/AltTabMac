@@ -11,7 +11,7 @@ import {
   createWebPageStructuredData,
 } from "@/lib/structured-data";
 
-const title = "Mac window switchers compared: macOS, AltTab, BetterCmdTab, Contexts, CmdTab, and Scopo";
+const title = "Mac window switchers compared: AltTab, Contexts, Scopo and CmdTab";
 const description =
   "Compare macOS switching, AltTab, BetterCmdTab, Contexts, CmdTab, and Scopo using source-dated first-party facts about window model, search, previews, pricing, and requirements.";
 const breadcrumbs = [
@@ -67,8 +67,8 @@ export default function MacWindowSwitchersPage() {
         headingAs="h1"
         breadcrumbs={breadcrumbs}
         eyebrow="Source-dated landscape"
-        title="Mac window switchers compared without pretending one fits everyone"
-        description="This is a decision guide, not a winner's podium. It uses Apple Support and each product's own current pages, labels commercial terms explicitly, and treats missing information as unknown rather than as a missing feature."
+        title="Mac window switchers compared: AltTab, Contexts, Scopo and CmdTab"
+        description="Not sure which Mac window switcher fits? This is a decision guide, not a winner's podium. It uses Apple Support and each product's own current pages, labels commercial terms explicitly, and treats missing information as unknown rather than as a missing feature."
         className="pt-14"
       >
         <div className="mb-10 flex flex-col gap-4 border-b border-white/8 pb-8 sm:flex-row sm:items-center sm:justify-between">

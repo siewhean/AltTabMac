@@ -36,6 +36,7 @@ for (const requiredPath of [
   "/features/quick-actions",
   "/guides/switch-between-windows-on-mac",
   "/guides/cmd-backtick-not-working-mac",
+  "/guides/alt-tab-for-mac",
   "/compare/cmdtab-vs-macos-command-tab",
   "/compare/cmdtab-vs-alttab",
   "/compare/mac-window-switchers",

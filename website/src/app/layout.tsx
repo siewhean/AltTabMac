@@ -18,7 +18,10 @@ import "./globals.css";
 // proxy.ts; the dashboard renders per request with a strict nonce policy.
 
 const siteUrl = getSiteUrl();
-const defaultTitle = `${siteConfig.name} macOS window switcher for individual windows and search`;
+const defaultTitle = `${siteConfig.name}: Alt+Tab for Mac that switches windows, not just apps`;
+// Plain-words search snippet; siteConfig.description keeps the precise wording used by the schema and manifest.
+const defaultDescription =
+  "Switch between individual windows on your Mac, not just apps. Previews, search and three ways to switch. Private beta: join the waitlist.";
 const defaultShowcasePoster = "/showcase/overview-poster.webp";
 
 function webmasterVerification(): Metadata["verification"] {
@@ -45,7 +48,7 @@ export const metadata: Metadata = {
     default: defaultTitle,
     template: `%s | ${siteConfig.name}`,
   },
-  description: siteConfig.description,
+  description: defaultDescription,
   applicationName: siteConfig.name,
   authors: [{ name: siteConfig.name, url: siteUrl }],
   creator: siteConfig.name,
@@ -68,7 +71,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     title: defaultTitle,
-    description: siteConfig.description,
+    description: defaultDescription,
     url: siteUrl,
     siteName: siteConfig.name,
     images: [
@@ -83,7 +86,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: defaultTitle,
-    description: siteConfig.description,
+    description: defaultDescription,
     images: [defaultShowcasePoster],
   },
   icons: {
