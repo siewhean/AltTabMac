@@ -29,6 +29,12 @@ const resources = [
     body: "Match the native shortcut or CmdTab workflow to the switching problem you actually need to solve.",
   },
   {
+    href: "/guides/command-tab-mac",
+    eyebrow: "Mac guide",
+    title: "Every Command Tab shortcut on Mac",
+    body: "Learn the hidden keys inside the Command-Tab switcher, the built-in window shortcuts, and how to switch individual windows instead of apps.",
+  },
+  {
     href: "/compare/mac-window-switchers",
     eyebrow: "Market landscape",
     title: "Compare macOS, AltTab, BetterCmdTab, Contexts, CmdTab, and Scopo",

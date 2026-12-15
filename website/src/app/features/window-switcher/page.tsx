@@ -15,7 +15,7 @@ import {
   createWebPageStructuredData,
 } from "@/lib/structured-data";
 
-const title = "CmdTab macOS window switcher with live previews and global MRU";
+const title = "Show all windows on Mac with live previews";
 const description =
   "CmdTab is a standalone macOS window-switcher app that replaces an app-only Command-Tab view with individual windows, exact-window recent-use ordering, previews, search, and quick actions.";
 const breadcrumbs = [

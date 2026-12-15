@@ -132,6 +132,14 @@ export default function SwitchWindowsGuidePage() {
                   If Command+` is not working, try these checks →
                 </a>
               ) : null}
+              {method.shortcut === "Command-Tab" ? (
+                <a
+                  className="mt-4 inline-block text-sm font-medium text-cyan underline underline-offset-4 hover:text-text"
+                  href="/guides/command-tab-mac"
+                >
+                  See every Command-Tab shortcut →
+                </a>
+              ) : null}
             </article>
           ))}
         </div>

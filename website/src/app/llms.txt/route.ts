@@ -58,6 +58,8 @@ export async function GET() {
 - [Mac window-switcher landscape](${siteUrl}/compare/mac-window-switchers): built-in macOS switching, AltTab, BetterCmdTab, Contexts, CmdTab, and Scopo using first-party sources.
 - [CmdTab versus AltTab](${siteUrl}/compare/cmdtab-vs-alttab): focused comparison of switching model, search tiers, presentation, shortcuts, pricing, adoption signals, and evidence.
 - [CmdTab versus built-in macOS Command-Tab](${siteUrl}/compare/cmdtab-vs-macos-command-tab): app switching versus exact-window switching.
+- [CmdTab versus BetterCmdTab](${siteUrl}/compare/cmdtab-vs-bettercmdtab): free open-source Cmd+Tab replacement versus CmdTab beta, from first-party sources.
+- [Command Tab on Mac guide](${siteUrl}/guides/command-tab-mac): every Command-Tab key, window shortcuts, and switching individual windows.
 - Comparison sources reviewed: ${marketLandscape.reviewedAt}
 
 ## Trust and compatibility
