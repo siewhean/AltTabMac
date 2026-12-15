@@ -18,10 +18,10 @@ import "./globals.css";
 // proxy.ts; the dashboard renders per request with a strict nonce policy.
 
 const siteUrl = getSiteUrl();
-const defaultTitle = `${siteConfig.name}: Alt+Tab for Mac that switches windows, not just apps`;
+const defaultTitle = `${siteConfig.name}: a better Command Tab for Mac that switches windows`;
 // Plain-words search snippet; siteConfig.description keeps the precise wording used by the schema and manifest.
 const defaultDescription =
-  "Switch between individual windows on your Mac, not just apps. Previews, search and three ways to switch. Private beta: join the waitlist.";
+  "Command Tab only switches apps. CmdTab lets you see, search and switch every window on your Mac, like Alt+Tab. Private beta: join the waitlist.";
 const defaultShowcasePoster = "/showcase/overview-poster.webp";
 
 function webmasterVerification(): Metadata["verification"] {

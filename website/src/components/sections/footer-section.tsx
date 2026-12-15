@@ -9,6 +9,7 @@ const productLinks = [
   { href: "/features/window-switcher", label: "Window switcher" },
   { href: "/showcase", label: "Showcase" },
   { href: "/compare/mac-window-switchers", label: "Compare" },
+  { href: "/guides/command-tab-mac", label: "Command Tab guide" },
   { href: "/compatibility", label: "Compatibility" },
   { href: "/permissions", label: "Permissions" },
   { href: "/faq", label: "FAQ" },
